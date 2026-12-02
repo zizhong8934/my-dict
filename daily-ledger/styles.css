@@ -36,4 +36,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .rule-card{margin-top:10px}.rule-card .section-head{margin:0}.rule-card strong{overflow-wrap:anywhere}
 .sheet .money-input:focus-within{outline:2px solid #87caff;outline-offset:2px}.sheet .money-input input:focus{outline:none}
 
+.saving-summary>strong{display:block;color:var(--green);font-size:clamp(26px,7vw,36px);overflow-wrap:anywhere}
+.saving-summary dl{display:grid;gap:8px}.saving-summary dl div{display:flex;justify-content:space-between;gap:8px}.saving-summary dt{color:var(--soft)}.saving-summary dd{margin:0;font-weight:650}
+
 
